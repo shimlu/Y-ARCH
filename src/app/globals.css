@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sans), ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-canvas: #FFFFFF;
+  --color-concrete: #F4F4F6;
+  --color-ink: #111114;
+  --color-muted: #71717A;
+  --color-violet: #3B1E6D;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #FFFFFF;
+    color: #111114;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    background-color: #FFFFFF;
+    color: #111114;
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: #3B1E6D;
+    color: #FFFFFF;
+  }
+}
+
+/* Swiss Architectural 0px Range Slider */
+input[type="range"].yexue-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 28px;
+  background: transparent;
+  cursor: pointer;
+  touch-action: pan-y;
+}
+
+input[type="range"].yexue-slider:focus {
+  outline: none;
+}
+
+input[type="range"].yexue-slider::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 2px;
+  background: rgba(17, 17, 20, 0.14);
+  border-radius: 0px;
+}
+
+input[type="range"].yexue-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: #3B1E6D;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 0 0 1px #3B1E6D;
+  border-radius: 0px;
+  margin-top: -9px;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+}
+
+input[type="range"].yexue-slider:hover::-webkit-slider-thumb,
+input[type="range"].yexue-slider:active::-webkit-slider-thumb {
+  transform: scale(1.12);
+  background: #111114;
+  box-shadow: 0 0 0 1px #111114;
+}
+
+input[type="range"].yexue-slider::-moz-range-track {
+  width: 100%;
+  height: 2px;
+  background: rgba(17, 17, 20, 0.14);
+  border-radius: 0px;
+}
+
+input[type="range"].yexue-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  background: #3B1E6D;
+  border: 2px solid #FFFFFF;
+  box-shadow: 0 0 0 1px #3B1E6D;
+  border-radius: 0px;
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), background-color 0.2s ease;
+}
+
+/* Hide scrollbars cleanly for horizontal filmstrip */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
